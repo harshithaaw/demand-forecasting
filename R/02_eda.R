@@ -8,6 +8,8 @@ library(tidyverse)
 library(lubridate)
 
 # Load cleaned data
+
+
 daily_sales  <- read_csv("data/daily_sales_clean.csv")
 weekly_sales <- read_csv("data/weekly_sales_clean.csv")
 sales_clean  <- read_csv("data/sales_clean.csv") %>%
