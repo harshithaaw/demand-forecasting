@@ -1,0 +1,17 @@
+# R artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Data (too large for GitHub)
+data/superstore_sales.csv
+data/*.csv
+
+# Generated outputs (optional — include if small)
+outputs/plots/
+outputs/forecasts/*.rds
+
+# OS files
+.DS_Store
+Thumbs.db
